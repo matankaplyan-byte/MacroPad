@@ -141,7 +141,7 @@ python main.py
 
 The complete Bill of Materials for the MacroPad, including component quantities, values, and LCSC part numbers, is available here:
 
-[View the MacroPad BOM](macropad/macro_pad_BOM.csv)
+[View the MacroPad BOM](macropad/macro_pad_BOM_priced.csv)
 
 ## Hack Club Forge
 
