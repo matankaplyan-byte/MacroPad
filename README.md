@@ -132,7 +132,7 @@ python main.py
 - [x] Implement unlimited custom layouts
 - [x] Add rotary encoder controls
 - [x] Finish the 3D-printed enclosure design
-- [ ] Fix the enclosure print
+- [x] Fix the enclosure print
 - [ ] Manufacture and assemble the custom PCB
 - [ ] Integrate the ST7789 display
 - [ ] Test the final hardware
