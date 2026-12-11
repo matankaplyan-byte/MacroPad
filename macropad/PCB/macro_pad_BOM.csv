@@ -1,4 +1,4 @@
-"Reference","Value","Footprint","Exclude from Board","Exclude from Simulation","Qty","LCSC"
+"Reference","Value","Footprint","Exclude from Board","Exclude from Simulation","Qty","LCSC","Manufacturer","Unit Price (USD)","Total Price (USD)","Purchase Link"
 "C1","1uF","Capacitor_SMD:C_0603_1608Metric","","","1","C113807"
 "C2,C3","1uF","C_0603_1608Metric","","","2","C113807"
 "C4,C5,C6,C7,C8","100nf","C_0603_1608Metric","","","5","C49326605"
