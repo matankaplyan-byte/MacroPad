@@ -10,7 +10,7 @@ J2,Conn_01x07_Pin,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,Exc
 "R4,R5",27Ω,Resistor_SMD:R_0603_1608Metric,,,2,C25190,UNI-ROYAL (Uniroyal Elec),0.0017,0.0034,https://jlcpcb.com/partdetail/25933-0603WAF270JT5E/C25190
 "R6,R7",10kΩ,Resistor_SMD:R_0603_1608Metric,,,2,C25804,UNI-ROYAL (Uniroyal Elec),0.0017,0.0034,https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804
 "SW1,SW4,SW5,SW6,SW7,SW8",SW_Push,Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB,Excluded from board,,6,,AliExpress seller (brand not specified),2.34,14.04,https://he.aliexpress.com/item/1005002889028176.html
-"SW2,SW3",SW_Push,SW_SPST_TL3342,,,2,C2886897,,,,
+"SW2,SW3",SW_Push,SW_SPST_TL3342,,,2,C2886894,E-Switch,1.0151,2.0302,https://jlcpcb.com/partdetail/ESwitch-TL3342F260QG/C2886894
 SW9,RotaryEncoder_Switch,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical,,,1,,AliExpress seller (brand not specified),,,https://he.aliexpress.com/item/1005012139392211.html
 U1,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,,,1,C2040,Raspberry Pi,1.0854,1.0854,https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
 U2,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,,,1,C51118,Diodes Incorporated,0.1665,0.1665,https://jlcpcb.com/partdetail/DiodesIncorporated-AP2112K_33TRG1/C51118
