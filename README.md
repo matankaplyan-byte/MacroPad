@@ -16,7 +16,7 @@ For example:
 
 - **Layout 1 — Everyday:** WhatsApp, YouTube, Discord mute, media controls, etc.
 - **Layout 2 — Programming:** Copy, paste, run code, open applications, and shortcuts.
-- **Layout 3 — Sim Racing:** Game shortcuts and other racing-related controls.
+- **Layout 3 — Gaming:** Game shortcuts and other and discord calls and mute.
 
 Users will be able to create as many layouts as they want and customize the actions assigned to each key.
 
