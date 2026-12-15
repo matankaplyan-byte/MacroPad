@@ -8,7 +8,7 @@ A fully customizable 6-key macro pad powered by a custom RP2040 PCB, featuring a
 
 ## The Idea
 
-The goal is to create a macro pad with **unlimited custom layouts**.
+The goal is to create a macro pad with **unlimited custom(almost) layouts**.
 
 Each layout contains six customizable macros. By pressing the rotary encoder's built-in button, users will be able to switch between layouts without opening the desktop application.
 
