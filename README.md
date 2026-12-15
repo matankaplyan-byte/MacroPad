@@ -1,7 +1,7 @@
 
 # MacroPad
 
-A fully customizable 6-key macro pad powered by a custom RP2040 PCB, featuring a rotary encoder, a 1.3-inch display, and a Python desktop application.
+A fully customizable 6-key macro pad powered by a custom RP2040 PCB, featuring a rotary encoder, a 1.3-inch display, and a Python desktop app.
 
 <img width="2560" height="1440" alt="Screenshot (862)" src="https://github.com/user-attachments/assets/53ceb863-d34f-47a9-a3cf-e2365d863bde" />
 
@@ -29,9 +29,11 @@ Users will be able to create as many layouts as they want and customize the acti
 - USB-C connection
 - Custom 3D-printed enclosure
 
-The rotary encoder will control volume when rotated and switch between macro layouts when pressed.
+The rotary encoder will control volume when rotated and switch between macro layouts when pressed,
+when if you press the rotary encoder it will go forward(layout 1 to layout 2) and a double press will make the layout go 1 back.
 
-The display is intended to show useful information about the currently selected layout and macros.
+The display is intended to show useful information about the currently selected layout and macros. and more quality of life 
+features 
 
 ### PCB Design
 
