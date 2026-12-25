@@ -166,7 +166,7 @@ The complete Bill of Materials for the MacroPad, including component quantities,
 This project is being developed for Hack Club Forge.
 
 [View the project on Forge](https://forge.hackclub.com/projects/4199)
-###  credits
-The Raccoon Lab for giving me the idea
-Woyta the creator EC11 Encoder Knob Split Shaft
-arimb the creator of the Cherry MX Keycaps - Contoured Surface
+### Credits
+- [The Raccoon Lab](https://youtu.be/mQWwuhmNZpA?si=6yqK5srodyX1VIrW) for giving me the idea.
+- Woyta, the creator of [EC11 Encoder Knob Split Shaft](https://makerworld.com/en/models/2430821-ec11-encoder-knob-split-shaft) — licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- arimb, the creator of [Cherry MX Keycaps - Contoured Surface](https://makerworld.com/en/models/769904-cherry-mx-keycaps-contoured-surface#profileId-705629) — licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
