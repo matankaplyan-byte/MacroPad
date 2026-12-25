@@ -76,14 +76,17 @@ I imported models of the PCB components, including the switches, screen, and rot
 The enclosure was designed as two separate pieces, with holes for heat-set inserts and screws to hold them together.
 
 The first print still needs some improvements because the supports damaged the top part, but the bottom part printed successfully.
-## Assembly Instruction
-1. Print the top and bottom enclosure pieces.
-2. Install the heat-set inserts
-3. Prepare the manufactured PCB and install the remaining mechanical components(encoder screen and switchs).
-4. Mount the PCB inside the enclosure
-5. Secure the two enclosure pieces together using screws.
-6. Attach the six keycaps and rotary encoder knob.
-7. Connect the MacroPad to the computer using USB-C and test its functionality.
+##Assembly Instructions
+1. Print the top and bottom enclosure pieces [CAD files](macropad/CAD).
+2. Install the heat-set inserts (6 mm long for the bottom and 3 mm long for the top).
+3. Prepare the manufactured PCB and install the remaining components (encoder, screen and switches).
+4. Connect the PCB to the computer using USB-C and flash the firmware.
+5. Install the Python desktop application and its dependencies.
+6. Perform an initial functionality test before installing the PCB inside the enclosure.
+7. Mount the PCB inside the enclosure.
+8. Secure the two enclosure pieces together using screws.
+9. Attach the six keycaps and rotary encoder knob.
+10. Connect the assembled MacroPad to the computer and test all its features.
 
 ## Desktop Software
 
