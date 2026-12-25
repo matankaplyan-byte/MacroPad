@@ -34,6 +34,11 @@ when if you press the rotary encoder it will go forward(layout 1 to layout 2) an
 
 The display is intended to show useful information about the currently selected layout and macros. and more quality of life 
 features 
+### Why I Built It
+So, for a long time, I wanted to make a cool electronics project with a PCB and a 3D model, but I just couldn't find a good project idea. One day, I saw a video by The Raccoon Lab titled DIY MacroPad, Controls EVERYTHING (nice vid).
+But I didn't want to buy the parts and build his macropad using his firmware, his PCB and his model, which he originally made for himself. I wanted it to be mine.
+So, now that I had a project in mind, I started planning, and that is how the MacroPad was born.
+
 
 ### PCB Design
 
@@ -71,6 +76,14 @@ I imported models of the PCB components, including the switches, screen, and rot
 The enclosure was designed as two separate pieces, with holes for heat-set inserts and screws to hold them together.
 
 The first print still needs some improvements because the supports damaged the top part, but the bottom part printed successfully.
+## Assembly Instruction
+1. Print the top and bottom enclosure pieces.
+2. Install the heat-set inserts
+3. Prepare the manufactured PCB and install the remaining mechanical components(encoder screen and switchs).
+4. Mount the PCB inside the enclosure
+5. Secure the two enclosure pieces together using screws.
+6. Attach the six keycaps and rotary encoder knob.
+7. Connect the MacroPad to the computer using USB-C and test its functionality.
 
 ## Desktop Software
 
