@@ -76,7 +76,7 @@ I imported models of the PCB components, including the switches, screen, and rot
 The enclosure was designed as two separate pieces, with holes for heat-set inserts and screws to hold them together.
 
 The first print still needs some improvements because the supports damaged the top part, but the bottom part printed successfully.
-##Assembly Instructions
+## Assembly Instructions
 1. Print the top and bottom enclosure pieces [CAD files](macropad/CAD).
 2. Install the heat-set inserts (6 mm long for the bottom and 3 mm long for the top).
 3. Prepare the manufactured PCB and install the remaining components (encoder, screen and switches).
@@ -116,7 +116,7 @@ The controller is being developed in Python using Tkinter.
 - Testing communication with the final hardware
 
 ## Current Prototype
-
+macropad/firmware/macropad.ino
 An **Arduino Pro Micro with a single push button** is being used to test the software.
 
 The Arduino sends button-press events to Python over USB Serial, allowing the desktop application to execute macros.
