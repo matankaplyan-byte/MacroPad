@@ -23,7 +23,7 @@ PCBA,Double-sided Assembly Including Components,,,,2,,JLCPCB,49.11,98.22,https:/
 SHIPPING1,JLCPCB Estimated Shipping,,,,1,,JLCPCB,2.00,2.00,
 COUPON,JLCPCB Discount,,,,1,,JLCPCB,-9.00,-9.00,
 DISPLAY,ST7789 Display,,,,1,,AliExpress,4.15,4.15,https://he.aliexpress.com/item/1005013769209404.html
-SWITCHES,Outemu Switches (10-pack),,,,1,,Outemu,2.34,2.34,https://he.aliexpress.com/item/1005002889028176.html
+SWITCHES,AliExpress Switches (10-pack),,,,1,,Outemu,2.34,2.34,https://he.aliexpress.com/item/1005002889028176.html
 SHIPPING2,Switch Shipping,,,,1,,AliExpress,1.16,1.16,
 ENCODER,EC11 Rotary Encoder,,,,1,,AliExpress,TBD,TBD,https://he.aliexpress.com/item/1005012139392211.html
 ENCLOSURE,PLA Filament (40g at 75 ILS/kg),,,,1,,Own filament,0.91,0.91,
