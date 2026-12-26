@@ -126,6 +126,13 @@ I also connected a 0.96-inch OLED display and rotary encoder to test the display
 **The Arduino Pro Micro is not part of the final hardware design.** It is only being used for development and testing while the custom PCB is being manufactured.
 
 ## Installation (Current Prototype)
+- Open macropad/firmware/macropad.ino in Arduino IDE.
+- Connect the Pro Micro via USB.
+- Select the correct board and processor configuration.
+- Select the COM port.
+- Click Upload.
+- Continue with the existing Python application installation instructions.
+
 
 Install the Python dependencies:
 
