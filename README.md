@@ -77,7 +77,8 @@ The enclosure was designed as two separate pieces, with holes for heat-set inser
 
 The first print still needs some improvements because the supports damaged the top part, but the bottom part printed successfully.
 ## Assembly Instructions
-1. Print the top and bottom enclosure pieces [CAD files](macropad/CAD).
+**important the current firmware is a prototype** 
+1. Print the top and bottom enclosure pieces, keycaps and the knob. [CAD files](macropad/CAD).
 2. Install the heat-set inserts (6 mm long for the bottom and 3 mm long for the top).
 3. Prepare the manufactured PCB and install the remaining components (encoder, screen and switches).
 4. Connect the PCB to the computer using USB-C and flash the firmware.
@@ -126,6 +127,7 @@ I also connected a 0.96-inch OLED display and rotary encoder to test the display
 **The Arduino Pro Micro is not part of the final hardware design.** It is only being used for development and testing while the custom PCB is being manufactured.
 
 ## Installation (Current Prototype)
+**important the current firmware is a prototype** 
 - Open macropad/firmware/macropad.ino in Arduino IDE.
 - Connect the Pro Micro via USB.
 - Select the correct board and processor configuration.
